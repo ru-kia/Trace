@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a12">
+  <meta name="description" content="A mystery investigation lab. Examine case files, connect evidence, and make your deduction.">
+  <title>TRACE — The Mystery Investigation Lab</title>
+  <link rel="icon" href="trace-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <div class="app-frame">
+    <header class="site-header">
+      <a class="brand" href="#home" data-action="navigate" data-view="home" aria-label="TRACE home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 42 42" role="img"><path d="M21 4.5c-9.1 0-16.5 7.3-16.5 16.4 0 5.4 2.1 9.2 4.1 12.7M21 10c-6.1 0-11 4.9-11 11 0 4.4 1.5 7.2 3.2 10.4M21 15.5c-3.1 0-5.6 2.5-5.6 5.6 0 5.7 1.5 9.5 3 13.1M21 4.5c9.1 0 16.5 7.3 16.5 16.4 0 5.4-2.1 9.2-4.1 12.7M21 10c6.1 0 11 4.9 11 11 0 4.4-1.5 7.2-3.2 10.4M21 15.5c3.1 0 5.6 2.5 5.6 5.6 0 5.7-1.5 9.5-3 13.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-word">TRACE<span class="brand-period">.</span><small>THE MYSTERY INVESTIGATION LAB</small></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <button type="button" data-action="navigate" data-view="home" class="nav-link" data-nav="home">Home</button>
+        <button type="button" data-action="navigate" data-view="cases" class="nav-link" data-nav="cases">Cases <span class="nav-count" id="nav-case-count">03</span></button>
+        <button type="button" data-action="navigate" data-view="progress" class="nav-link" data-nav="progress">My Progress</button>
+        <button type="button" data-action="navigate" data-view="about" class="nav-link" data-nav="about">About</button>
+      </nav>
+      <button class="header-cta" type="button" data-action="start-investigation"><span class="status-dot"></span><span id="header-cta-label">Open a case</span><span aria-hidden="true">↗</span></button>
+      <button class="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-action="toggle-menu"><span></span><span></span></button>
+    </header>
+    <main id="app" tabindex="-1" aria-live="off"></main>
+    <footer class="site-footer">
+      <div class="footer-brand"><span class="footer-mark">T</span><span>TRACE <span class="muted">/</span> The Mystery Investigation Lab</span></div>
+      <p>All cases are fictional. Every detail is part of the puzzle.</p>
+      <button class="footer-link" type="button" data-action="navigate" data-view="about">About the lab <span aria-hidden="true">↗</span></button>
+    </footer>
+  </div>
+  <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <div id="dialog-content"></div>
+    </div>
+  </dialog>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <noscript><p class="noscript-message">TRACE needs JavaScript to open case files and save your investigation progress.</p></noscript>
+</body>
+</html>
